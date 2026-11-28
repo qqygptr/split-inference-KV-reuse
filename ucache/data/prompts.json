@@ -1,0 +1,47 @@
+{
+  "_comment": "测试 prompt 集。每组用于一个实验目的。shared_prefix:两条共享 token 前缀;paraphrase:语义相同措辞不同;single_char_perturb:在 base 上替换/插入一个字;unrelated:主题互不相同的独立 prompt。",
+
+  "shared_prefix": [
+    {
+      "id": "sp1",
+      "base": "The capital of France is Paris, which is famous for the Eiffel Tower and the Louvre museum.",
+      "extension": "The capital of France is Paris, which is famous for the Eiffel Tower and the Louvre museum. Every year millions of tourists visit these landmarks."
+    },
+    {
+      "id": "sp2",
+      "base": "In machine learning, gradient descent is an optimization algorithm used to minimize the loss function by iteratively moving in the direction of steepest descent.",
+      "extension": "In machine learning, gradient descent is an optimization algorithm used to minimize the loss function by iteratively moving in the direction of steepest descent. The learning rate controls the step size."
+    }
+  ],
+
+  "paraphrase": [
+    {
+      "id": "pp1",
+      "a": "The quick brown fox jumps over the lazy dog.",
+      "b": "A swift auburn fox leaps above a sleepy hound."
+    },
+    {
+      "id": "pp2",
+      "a": "Transformer models use self-attention to capture long-range dependencies between tokens in a sequence.",
+      "b": "Self-attention mechanisms in transformers let the model attend to distant tokens within the input sequence."
+    }
+  ],
+
+  "single_char_perturb": {
+    "base": "The history of artificial intelligence began in the mid-twentieth century with the work of Alan Turing and others.",
+    "perturbations": [
+      "The history of artificial intelligence began in the mid-twentieth century with the work of Alan Turing and others."
+    ]
+  },
+
+  "unrelated": [
+    "Photosynthesis converts sunlight into chemical energy stored in glucose molecules within plant chloroplasts.",
+    "The Roman Empire collapsed in 476 AD after centuries of political instability and external invasions.",
+    "Quantum entanglement allows particles to share correlated states regardless of the distance between them.",
+    "DNA replication occurs during the S phase of the cell cycle and is semi-conservative in nature.",
+    "The Great Wall of China stretches over thirteen thousand miles across northern China.",
+    "Black holes are regions of spacetime where gravity is so strong that nothing can escape from them.",
+    "Penicillin was discovered by Alexander Fleming in 1928 and revolutionized antibiotic medicine.",
+    "The Mariana Trench is the deepest known point in Earth's oceans, reaching about 11 kilometers deep."
+  ]
+}
